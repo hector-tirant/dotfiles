@@ -2,10 +2,8 @@
 export PATH="$PATH:/Users/hectorgb/.docker/bin"
 # End of Docker Desktop section.
 
-# Import aliases
-. ~/.aliases
-
-
+# Add bin folder to path
 export PATH="/Users/hectorgb/.local/bin:$PATH"
 
+# homebrew
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
